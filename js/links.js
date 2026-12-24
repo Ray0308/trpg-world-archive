@@ -28,6 +28,9 @@
     /** マリウスの露天商 — 商品登録フォーム */
     shopForm: 'https://forms.gle/P9zPW7LHHr9CqUqY6',
 
+    /** クトゥルフTRPG 戦闘ボード（別リポジトリ trpg-battle の公開ページ） */
+    battleBoard: 'https://ray0308.github.io/trpg-battle/',
+
     /** PL/KP 共通 — 配布資料の Google ドライブフォルダ（リンクを知っている人が閲覧できる共有設定にすること） */
     filesDriveFolder: 'https://drive.google.com/drive/folders/1Wh-1nA_FKheUc9V3DdmbcWTVnlfzVfAb?usp=sharing',
 
